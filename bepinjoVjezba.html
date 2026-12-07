@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Moj kalkulator</title>
+</head>
+<body>
+
+    <h1>Mini kalkulator</h1>
+    <h2>bepica nam je glavni</h2>
+
+    <input type="number" id="broj1" placeholder="Prvi broj">
+    <input type="number" id="broj2" placeholder="Drugi broj">
+
+    <br><br>
+
+    <button onclick="zbroji()">Zbroji</button>g
+    <button onclick="oduzmi()">Oduzmi</button>
+    <button onclick="pomnozi()">Pomnozi</button>
+    <button onclick="podijeli()">Podijeli</button>
+
+    <h2 id="rezultat">Rezultat: </h2>
+
+    <script>
+        function zbroji() {
+            let a = Number(document.getElementById("broj1").value);
+            let b = Number(document.getElementById("broj2").value);
+
+            document.getElementById("rezultat").innerHTML = "Rezultat: " + (a + b);
+        }
+
+        function oduzmi() {
+            let a = Number(document.getElementById("broj1").value);
+            let b = Number(document.getElementById("broj2").value);
+
+            document.getElementById("rezultat").innerHTML = "Rezultat: " + (a - b);
+        }
+
+        function pomnozi() {
+            let a = Number(document.getElementById("broj1").value);
+            let b = Number(document.getElementById("broj2").value);
+
+            document.getElementById("rezultat").innerHTML = "Rezultat: " + (a * b);
+        }
+
+        function podijeli() {
+            let a = Number(document.getElementById("broj1").value);
+            let b = Number(document.getElementById("broj2").value);
+
+            if (b == 0) {
+                document.getElementById("rezultat").innerHTML = "Ne može se dijeliti s nulom!";
+            } else {
+                document.getElementById("rezultat").innerHTML = "Rezultat: " + (a / b);
+            }
+        }
+    </script>
+
+</body>
+</html>
