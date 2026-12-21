@@ -1,0 +1,28 @@
+[33mcommit 9d26dd4cf0d9cd1348965a3c23a7f8a41c4deb81[m
+Author: Jakov888 <prkicj888@gmail.com>
+Date:   Mon Nov 23 16:06:39 2026 +0100
+
+    molimteeeee
+
+[1mdiff --git a/jakov1.html b/jakov2.html[m
+[1msimilarity index 65%[m
+[1mrename from jakov1.html[m
+[1mrename to jakov2.html[m
+[1mindex d0ea5cc..2b1a603 100644[m
+[1m--- a/jakov1.html[m
+[1m+++ b/jakov2.html[m
+[36m@@ -4,11 +4,9 @@[m
+     <meta charset='utf-8'>[m
+     <meta name='viewport' content='width=device-width, initial-scale=1'>[m
+     <title>Page Title</title>[m
+[31m-    <link rel='stylesheet' >[m
+[32m+[m[32m    <link rel='stylesheet' href='main.css'>[m
+ </head>[m
+ <body>[m
+[31m-    <p>mrzim git</p>[m
+[31m-    <p>ide mi pas na k</p>[m
+[31m-    <img src="aa.jpg" alt="">[m
+[32m+[m[32m    <p>ua gitu</p>[m
+ </body>[m
+ </html>[m
+\ No newline at end of file[m
