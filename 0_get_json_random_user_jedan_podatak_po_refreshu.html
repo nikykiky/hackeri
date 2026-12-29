@@ -7,13 +7,13 @@
 <body>
 
         <h2>NIKOČLINS</h2>
+        <h1>srtzuikl</h1>
         <p>Using the randomuser API to display data using jQuery getJSON method.</p>
-        <div id="HAKERI"></div>
+        <div id="HAKERICA"></div>
 
         <script>
                 $(document).ready(function () {
                         $.getJSON('https://randomuser.me/api/', function (userData) {
-                                console.log(userData)
                                 var lgPhoto = "<img src='" + userData.results[0].picture["large"] + "'>"
                                 $('#photo').html(lgPhoto);
                         });
